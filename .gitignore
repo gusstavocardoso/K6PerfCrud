@@ -4,3 +4,5 @@ database.db-journal
 database.db-wal
 database.db-shm
 *.log
+*.html
+
